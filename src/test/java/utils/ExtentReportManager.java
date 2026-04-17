@@ -4,10 +4,16 @@ import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
+/**
+ * This class manages Extent Reports
+ */
 public class ExtentReportManager {
 
     private static ExtentReports extent;
 
+    /**
+     * Gets ExtentReports instance
+     */
     public static ExtentReports getInstance() {
         if (extent == null) {
             ExtentSparkReporter spark = new ExtentSparkReporter("target/extent-reports/extent-report.html");

@@ -11,17 +11,26 @@ import io.cucumber.java.Scenario;
 import utils.ExtentReportManager;
 import utils.ScreenshotUtil;
 
+/**
+ * This class manages test hooks
+ */
 public class Hooks extends BaseTest {
 
     private static final ExtentReports extent = ExtentReportManager.getInstance();
     private static ExtentTest test;
 
+    /**
+     * Sets up test before each scenario
+     */
     @Before
     public void setUp(Scenario scenario) {
         test = extent.createTest(scenario.getName());
         setup();
     }
 
+    /**
+     * Performs teardown after each scenario
+     */
     @After
     public void tearDown(Scenario scenario) {
 
@@ -40,6 +49,9 @@ public class Hooks extends BaseTest {
         super.tearDown();
     }
 
+    /**
+     * Flushes extent report after execution
+     */
     @AfterAll
     public static void flushReport() {
         ExtentReportManager.getInstance().flush();

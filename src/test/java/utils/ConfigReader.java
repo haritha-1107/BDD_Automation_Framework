@@ -3,6 +3,9 @@ package utils;
 import java.io.InputStream;
 import java.util.Properties;
 
+/**
+ * This class reads configuration properties
+ */
 public class ConfigReader {
 
     static Properties prop;
@@ -21,6 +24,9 @@ public class ConfigReader {
         }
     }
 
+    /**
+     * Gets value from config file based on key
+     */
     public static String get(String key) {
         return prop.getProperty(key);
     }

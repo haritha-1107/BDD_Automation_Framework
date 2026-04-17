@@ -6,16 +6,23 @@ import browser.EdgeBrowser;
 import org.openqa.selenium.WebDriver;
 import utils.ConfigReader;
 
-
-
+/**
+ * This class manages WebDriver setup and teardown
+ */
 public class BaseTest {
 
     private static WebDriver driver;
 
+    /**
+     * Gets WebDriver instance
+     */
     public static WebDriver getDriver() {
            return driver;
     }
 
+    /**
+     * Initializes WebDriver based on browser config
+     */
     public void setup() {
         String browser = ConfigReader.get("browser");
 
@@ -31,12 +38,13 @@ public class BaseTest {
         driver.manage().window().maximize();
     }
 
+    /**
+     * Closes browser and quits WebDriver
+     */
     public void tearDown() {
         if (driver != null) {
             driver.quit();
             driver = null;
         }
     }
-
-
 }

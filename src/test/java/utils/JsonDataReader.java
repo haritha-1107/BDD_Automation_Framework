@@ -5,6 +5,9 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 import java.io.InputStream;
 
+/**
+ * This class reads test data from JSON file
+ */
 public class JsonDataReader {
 
     private static JsonNode root;
@@ -17,6 +20,9 @@ public class JsonDataReader {
             throw new RuntimeException("Failed to load test-data.json", e);
         }
     }
+    /**
+     * Gets value from JSON based on key
+     */
     public static String get(String key) {
         return root.get(key).asText();
     }

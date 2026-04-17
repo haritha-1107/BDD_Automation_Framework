@@ -5,11 +5,17 @@ import utils.WaitUtil;
 
 import java.util.List;
 
+/**
+ * This class has methods for ProductPage
+ */
 public class ProductPage {
 
     private WebDriver driver;
     private WaitUtil wait;
 
+    /**
+     * Initializes ProductPage with driver and wait utilities
+     */
     public ProductPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WaitUtil(driver);
@@ -18,6 +24,9 @@ public class ProductPage {
     private By addToCartBtn = By.cssSelector("button[data-test='shippingButton']");
     //private By productTitles = By.cssSelector("[data-test='@web/ProductCard/title']");
 
+    /**
+     * Selects a product from results based on product name
+     */
     public void selectProductFromResults(String productName) {
         By locator = By.cssSelector("a[data-test*='ProductCard/title'] div[title]");
         JavascriptExecutor js = (JavascriptExecutor) driver;
@@ -40,6 +49,9 @@ public class ProductPage {
         }
     }
 
+    /**
+     * Clicks on Add to Cart button
+     */
     public void clickAddToCart() {
         wait.waitForClick(addToCartBtn).click();
     }
