@@ -2,7 +2,7 @@
 
 Hybrid test automation framework using Java, Selenium, Cucumber, TestNG, and Maven — built on the Page Object Model (POM) pattern with BDD-style test scenarios targeting [Target.com](https://www.target.com).
 
-**GitHub Repository:** [https://github.com/haritha-1107/BDD_Automation_Framework.git](https://github.com/haritha-1107/BDD_Automation_Framework.git)
+**GitHub Repository:** [https://github.com/haritha-1107/Selenium_Automation_Framework](https://github.com/haritha-1107/Selenium_Automation_Framework)
 
 
 ## Tech Stack
